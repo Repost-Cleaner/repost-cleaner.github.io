@@ -68,4 +68,4 @@ If we update this Privacy Policy, the new version will be posted here with a new
 
 ## 10. Contact
 
-For privacy questions, support, or data inquiries, contact: **[YOUR-SUPPORT-EMAIL@DOMAIN.COM]**
+For privacy questions, support, or data inquiries, contact: **nicheranger@gmail.com**
